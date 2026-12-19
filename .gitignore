@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/TestResults/
+node_modules/
+dist/
+*.user
+*.suo
+
+# Local configuration and secrets
+appsettings.json
+appsettings.*.json
