@@ -8,4 +8,5 @@ dist/
 
 # Local configuration and secrets
 appsettings.json
-appsettings.*.json.vs/
+appsettings.*.json
+.vs/
